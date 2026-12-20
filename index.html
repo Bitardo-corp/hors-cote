@@ -1,0 +1,100 @@
+<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hors-Cote · values foot sur les marchés joueurs</title>
+<meta name="description" content="Values foot sur les marchés joueurs : buteur, passeur, décisif. Suivi de bankroll public.">
+<link rel="icon" href="logo.png">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@700&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0}
+body{background:#0B0B10;color:#F8FAFC;font-family:'JetBrains Mono',monospace;line-height:1.55;
+ background-image:linear-gradient(#15151e 1px,transparent 1px),linear-gradient(90deg,#15151e 1px,transparent 1px);background-size:48px 48px}
+main{max-width:720px;margin:0 auto;padding:48px 20px 40px}
+header{display:flex;align-items:center;gap:18px;margin-bottom:10px}
+header img{width:72px;height:72px;border-radius:50%}
+h1{font:700 44px 'Space Grotesk';letter-spacing:-1.5px}h1 span{color:#8B5CF6}
+.tag{color:#94A3B8;font-size:14px}
+nav{display:flex;gap:16px;flex-wrap:wrap;margin:22px 0 8px;font-size:13px}
+nav a{color:#FACC15;text-decoration:none}
+section{margin-top:44px}
+h2{font-size:13px;color:#8B5CF6;text-transform:uppercase;letter-spacing:2px;margin-bottom:14px}
+h2::before{content:"// "}
+p{color:#CBD5E1;font-size:14px;margin-bottom:10px}
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+.kpi{background:#13131b;border:1px solid #2a2a38;padding:14px}
+.kpi b{display:block;font-size:22px}.kpi small{color:#94A3B8;font-size:11px}
+.pos{color:#22C55E}.neg{color:#EF4444}.att{color:#94A3B8}
+table{width:100%;border-collapse:collapse;font-size:13px;background:#13131b;border:1px solid #2a2a38}
+th,td{padding:9px 10px;text-align:left;border-bottom:1px solid #22222e}
+th{color:#94A3B8;font-weight:400;font-size:11px;text-transform:uppercase}
+td.n{text-align:right}
+.histo{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.box{background:#13131b;border:1px solid #2a2a38;padding:14px 16px}
+.box .t{font-weight:700}.box .d{color:#94A3B8;font-size:12px;margin-top:4px}
+ol{padding-left:20px;color:#CBD5E1;font-size:14px}ol li{margin-bottom:8px}
+.ref{display:flex;justify-content:space-between;align-items:center;gap:10px;background:#13131b;border:1px solid #2a2a38;padding:12px 16px;margin-bottom:8px;font-size:13px;color:inherit;text-decoration:none}
+.ref span.c{color:#FACC15;font-weight:700;letter-spacing:2px}
+button{background:#FACC15;color:#0B0B10;border:0;font:700 12px 'JetBrains Mono';padding:7px 11px;cursor:pointer}
+footer{margin-top:44px;padding-top:18px;border-top:1px solid #22222e;color:#64748B;font-size:11px;line-height:1.7}
+@media(max-width:560px){.kpis{grid-template-columns:1fr 1fr}.histo{grid-template-columns:1fr}h1{font-size:36px}.hide-m{display:none}}
+</style></head><body><main>
+
+<header><img src="logo.png" alt="HC"><div><h1>Hors<span>-</span>Cote</h1><div class="tag">values foot · buteur · passeur · décisif</div></div></header>
+<nav><a href="#bilan">bilan</a><a href="#picks">picks</a><a href="#historique">historique</a><a href="#methode">méthode</a><a href="https://x.com/HorsCoteFR">X @HorsCoteFR</a></nav>
+
+<section id="bilan"><h2>Bilan Hors-Cote</h2>
+<div class="kpis">
+ <div class="kpi"><b id="k-n">0</b><small>picks</small></div>
+ <div class="kpi"><b id="k-gp">0 / 0</b><small>gagnés / perdus</small></div>
+ <div class="kpi"><b id="k-u">0</b><small>unités (% de BK)</small></div>
+ <div class="kpi"><b id="k-roi">–</b><small>ROI</small></div>
+</div>
+<p style="margin-top:12px;font-size:12px;color:#94A3B8">Chaque pick publié est noté ici, avec son résultat. Rien n'est effacé. Départ : 20 décembre 2026.</p>
+</section>
+
+<section id="picks"><h2>Derniers picks</h2>
+<table><thead><tr><th>Date</th><th>Pari</th><th class="hide-m">Match</th><th>Cote</th><th>Mise</th><th>Résultat</th></tr></thead><tbody id="tb"></tbody></table>
+</section>
+
+<section id="historique"><h2>Historique perso</h2>
+<p>Avant Hors-Cote, je suivais déjà tout. Mes deux anciennes bankrolls, telles qu'enregistrées sur Bet-Analytix :</p>
+<div class="histo">
+ <div class="box"><div class="t">2022 · <span class="pos">+2 900 €</span></div><div class="d">1 223 paris · ROI +8,4 %</div></div>
+ <div class="box"><div class="t">2023 → 2026 · <span class="pos">+3 340 €</span></div><div class="d">2 296 paris · ROI +5,7 %</div></div>
+</div>
+<p style="margin-top:10px;font-size:12px;color:#94A3B8">≈ 3 500 paris suivis. Les résultats passés ne disent rien des résultats futurs.</p>
+</section>
+
+<section id="methode"><h2>Méthode</h2>
+<ol>
+ <li><b>Je compare les cotes</b> d'une dizaine de bookmakers sur les marchés joueurs : buteur, passeur, décisif.</li>
+ <li><b>Je cherche l'écart</b> : un book qui paie nettement plus que les autres sur le même joueur. C'est ça, une value.</li>
+ <li><b>Je trie</b> : poste du joueur, temps de jeu, tireur de pénos ou pas, adversaire, compo probable. Un écart sur un joueur qui ne joue pas, ce n'est pas une value.</li>
+ <li><b>Je mise petit et pareil</b> : une fraction de bankroll, jamais de rattrapage.</li>
+</ol>
+<p>0 pick un jour, 10 le lendemain : je ne publie que quand il y a une vraie value.</p>
+</section>
+
+<section id="parrainages"><h2>Parrainages</h2>
+<p style="font-size:12px;color:#94A3B8">Si tu ouvres un compte chez un de ces opérateurs agréés, tu peux passer par mon parrainage : on reçoit chacun un bonus.</p>
+<div class="ref"><div>Betclic · 10 € de Feebets chacun</div><div><span class="c">EURE59J8</span> <button onclick="navigator.clipboard.writeText('EURE59J8');this.textContent='copié'">copier</button></div></div>
+<a class="ref" href="https://www.unibet.fr/inscription/?campaign=271026&amp;parrain=E13637CA4C5468CF" rel="sponsored nofollow"><div>Unibet · jusqu'à 10 € de bonus bet chacun</div><div>→</div></a>
+</section>
+
+<footer>
+Hors-Cote partage des analyses, pas des certitudes. Aucun conseil personnalisé, aucun pronostic payant.<br>
+Liens et codes de parrainage : je reçois un bonus si tu t'inscris. Opérateurs agréés par l'ANJ uniquement.<br>
+Interdit aux moins de 18 ans. Jouer comporte des risques : endettement, isolement, dépendance. Pour être aidé, appelle le 09 74 75 13 13 (appel non surtaxé).
+</footer>
+</main>
+<script src="picks.js"></script>
+<script>
+const fr=(n,d=2)=>n.toLocaleString('fr-FR',{minimumFractionDigits:d,maximumFractionDigits:d});
+const R={gagne:['gagné','pos'],perdu:['perdu','neg'],rembourse:['remboursé','att'],attente:['en attente','att']};
+let g=0,p=0,u=0,m=0;
+PICKS.forEach(k=>{if(k.resultat==='gagne'){g++;u+=k.mise*(k.cote-1);m+=k.mise}else if(k.resultat==='perdu'){p++;u-=k.mise;m+=k.mise}});
+document.getElementById('k-n').textContent=PICKS.length;
+document.getElementById('k-gp').textContent=g+' / '+p;
+const ku=document.getElementById('k-u');ku.textContent=(u>0?'+':'')+fr(u);ku.className=u>0?'pos':u<0?'neg':'';
+const kr=document.getElementById('k-roi');if(m){const r=u/m*100;kr.textContent=(r>0?'+':'')+fr(r,1)+' %';kr.className=r>=0?'pos':'neg'}
+document.getElementById('tb').innerHTML=[...PICKS].reverse().map(k=>{const [t,c]=R[k.resultat];const d=k.date.split('-').reverse().slice(0,2).join('/');
+return `<tr><td>${d}</td><td>${k.pari}<br><small style="color:#94A3B8">${k.book}</small></td><td class="hide-m">${k.match}</td><td class="n">${fr(k.cote)}</td><td class="n">${fr(k.mise)} %</td><td class="${c}">${t}</td></tr>`}).join('');
+</script></body></html>
